@@ -1,0 +1,17 @@
+name = "nano-banana-banban"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# AI 绑定配置
+[ai]
+binding = "AI"
+
+[env.production]
+name = "nano-banana"
+
+[env.production.ai]
+binding = "AI"
+
+[env.development]
+name = "nano-banana-banban-dev"

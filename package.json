@@ -1,0 +1,14 @@
+{
+  "name": "nano-banana-banban",
+  "version": "1.0.0",
+  "description": "斑斑版本 - 香蕉AI图片生成器",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy-prod": "wrangler deploy --env production"
+  },
+  "keywords": ["cloudflare", "workers", "ai", "banana", "image-generation"],
+  "author": "mmix.xia@gmail.com",
+  "license": "MIT"
+}
